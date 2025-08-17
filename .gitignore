@@ -3,6 +3,20 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Project-specific files
+.env
+.env.local
+.env.production
+.env.staging
+logs/
+*.log
+
+# Documentation downloads (optional - uncomment if you don't want to track docs)
+# langchain-docs/
+
+# Streamlit
+.streamlit/
+
 # C extensions
 *.so
 
